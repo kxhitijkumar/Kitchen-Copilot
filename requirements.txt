@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+faiss-cpu
+ollama
+crawl4ai
+beautifulsoup4
+requests
+pydantic
+numpy
+streamlit

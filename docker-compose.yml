@@ -1,0 +1,17 @@
+
+services:
+  whoogle-search:
+    image: benbusby/whoogle-search
+    ports:
+      - "5000:5000"
+    environment:
+      - WHOOGLE_CONFIG_GET_ONLY=1
+  
+  postgres_db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: secretpassword
+      POSTGRES_DB: kitchencopilot
+    ports:
+      - "5433:5432" # Maps local 5433 to container 5432
