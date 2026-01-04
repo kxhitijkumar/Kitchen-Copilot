@@ -15,6 +15,9 @@ The LLM (Qwen 2.5) is used strictly for reasoning and synthesis—not for invent
 4. **Consensus Engine:** Cross-references claims (ingredients/steps) across sources. Only claims meeting a threshold (e.g., 0.65) are retained.
 5. **LLM Synthesis:** Generates the final recipe using *only* verified facts.
 
+   <img width="1598" height="956" alt="image" src="https://github.com/user-attachments/assets/b11f06a1-d053-40cd-9957-bb264ce81999" />
+
+
 ---
 
 ## Technology Stack
